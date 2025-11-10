@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>calculadora</title>
+</head>
+<body>
+
+    <div class="calculadora">
+        <input type="text"id="tela">
+
+        <button class="botão impar" onclick="limparTela()">C</button>
+        <button class="operador" onclick="adicionarValor('/')">/</button>
+        <button class="operador"onclick= "adicionarValor('*')">*</button>
+        <button class="apagar"> dell</button>
+    </div>
+    <!--seunda linha-->
+    <div class= "linha de botão" >
+        <button onclick="adicionarValor('7')".> 7 </button>
+        <button onclick="adicionarValor('8')".> 8 </button>
+        <button onclick="adicionarValor('9')".> 9 </button>
+    <button class="operador" onclick="adicionarValor('-')"> -</button> 
+    </div>
+    <!--terceira linha de botoes -->
+    <div class=" linha de botão"> 
+        <button onclick="adicionarValor('4')".> 4 </button>
+        <button onclick="adiconarValor('5')".> 5 </button>
+        <button onclick="adicionarValor('6')".> 6 </button>
+        <button class=" operador" onclick="adicionarValor('-')"> * </button>
+
+    </div>
+
+    
+    <!--quinta linha 0 e -->
+    <div class="linha de botão">
+        <button> 1</button>
+        <button>2</button>
+        <button>3</button>
+        <button class="calcular" onclick="calcularResultado()">=</button>
+    </div>
+
+
+    <div class=" linha de botão">
+        <button onclick="adicionarValor('0')">0</button>
+        <button onclick="adicionarValor('.')">.</button>
+    
+    </div>
+
+<script src="javascript.js"></script>
+</body>
+</html>
